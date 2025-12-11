@@ -1,0 +1,19 @@
+
+.parent {
+display: grid;
+grid-template-columns: repeat(4, 25%);
+grid-template-rows: repeat(5, 20vh);
+grid-column-gap: 15px;
+grid-row-gap: 10px;
+}
+
+.div1 { grid-area: 1 / 1 / 2 / 3; background-color: aquamarine;}
+.div2 { grid-area: 1 / 3 / 2 / 5; background-color: blueviolet; }
+.div3 { grid-area: 2 / 1 / 4 / 2; background-color: antiquewhite; }
+.div4 { grid-area: 2 / 2 / 4 / 3; background-color:brown}
+.div5 { grid-area: 4 / 1 / 6 / 2; background-color: bisque;}
+.div6 { grid-area: 4 / 2 / 6 / 3; background-color: blue;}
+.div7 { grid-area: 2 / 3 / 4 / 4; background-color: azure;}
+.div8 { grid-area: 2 / 4 / 4 / 5; background-color: cadetblue;}
+.div9 { grid-area: 4 / 3 / 6 / 4; background-color: chocolate;}
+.div10 { grid-area: 4 / 4 / 6 / 5; background-color: cornflowerblue;}
